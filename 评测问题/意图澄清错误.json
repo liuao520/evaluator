@@ -1,0 +1,40 @@
+{
+	"title": "关于「中医药文化融入大中小思政一体化路径创新」的研究需求澄清",
+	"description": "为了更精准地理解您的研究需求，请您填写以下几个关键问题，这将帮助我们确定最佳的分析范围与切入点。",
+	"fields": [
+		{
+			"id": "focus_aspect",
+			"label": "您最关注的研究切入点",
+			"type": "multi_select",
+			"required": true,
+			"options": [
+				"课程与教材体系设计",
+				"师资培训与能力提升",
+				"校园文化与实践载体",
+				"其他"
+			],
+			"answer": []
+		},
+		{
+			"id": "scope_layer",
+			"label": "优先聚焦的教育阶段",
+			"type": "single_select",
+			"required": true,
+			"options": ["小学阶段", "中学阶段", "高等教育阶段", "其他"],
+			"answer": ""
+		},
+		{
+			"id": "method_pref",
+			"label": "倾向的研究方法",
+			"type": "single_select",
+			"required": true,
+			"options": [
+				"案例剖析与对标",
+				"行动研究与试点",
+				"理论模型构建",
+				", \"其他\"]\n    },\n    {\n      \"id\": \"supplement\",\n      \"label\": \"补充说明\",\n      \"type\": \"textarea\",\n      \"required\": false\n    }\n  ],\n  \"defaults\": {},\n  \"reason\": \"用户虽提出主体“中医药文化融入大中小思政一体化路径创新”，但未明确研究的具体角度、学段或方法，因此判定为宽泛查询。\""
+			],
+			"answer": ", \"其他\"]\n    },\n    {\n      \"id\": \"supplement\",\n      \"label\": \"补充说明\",\n      \"type\": \"textarea\",\n      \"required\": false\n    }\n  ],\n  \"defaults\": {},\n  \"reason\": \"用户虽提出主体“中医药文化融入大中小思政一体化路径创新”，但未明确研究的具体角度、学段或方法，因此判定为宽泛查询。\""
+		}
+	]
+}
